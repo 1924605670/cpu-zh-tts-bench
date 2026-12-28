@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+outputs/
+*.wav
+*.mp3
+*.part
+.DS_Store
